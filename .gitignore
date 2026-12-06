@@ -1,0 +1,12 @@
+# IDE & Editor
+.vscode/
+.idea/
+
+# OS & Temporary files
+Thumbs.db
+.DS_Store
+*.log
+*.tmp
+
+# Local environment / secrets (kalau nanti ada)
+.env
